@@ -1,0 +1,126 @@
+.proctor-layout {
+  display: flex;
+  height: 100vh;
+  background-color: #f9fafb;
+}
+
+.proctor-sidebar {
+  width: 200px;
+  background: linear-gradient(180deg, #059669 0%, #047857 100%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.proctor-sidebar .sidebar-header {
+  padding: 24px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.proctor-sidebar .sidebar-header h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.role-badge.proctor {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.proctor-sidebar .sidebar-nav {
+  flex: 1;
+  padding: 16px 0;
+  overflow-y: auto;
+}
+
+.proctor-sidebar .nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  transition: all 0.2s;
+  border-left: 3px solid transparent;
+}
+
+.proctor-sidebar .nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-left-color: white;
+}
+
+.proctor-sidebar .nav-item.active {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  border-left-color: white;
+  font-weight: 600;
+}
+
+.proctor-sidebar .nav-item span {
+  font-size: 16px;
+}
+
+.proctor-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.proctor-topbar {
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.proctor-topbar .topbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.proctor-topbar .topbar-content h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #059669;
+}
+
+.proctor-topbar .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.proctor-topbar .user-info {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.proctor-topbar .logout-btn {
+  padding: 8px 16px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.proctor-topbar .logout-btn:hover {
+  background-color: #dc2626;
+}
+
+.proctor-content {
+  flex: 1;
+  padding: 32px;
+  overflow-y: auto;
+}
+
