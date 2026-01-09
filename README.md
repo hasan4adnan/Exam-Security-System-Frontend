@@ -67,7 +67,7 @@ Proctors handle exam-day operations:
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/hasan4adnan/Exam-Security-System-Frontend
 cd Exam-Security-System-Frontend
 ```
 
